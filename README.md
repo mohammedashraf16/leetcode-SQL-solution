@@ -7,4 +7,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0620-not-boring-movies](https://github.com/mohammedashraf16/leetcode-SQL-solution/tree/master/0620-not-boring-movies) |
+| [1075-project-employees-i](https://github.com/mohammedashraf16/leetcode-SQL-solution/tree/master/1075-project-employees-i) |
 <!---LeetCode Topics End-->
