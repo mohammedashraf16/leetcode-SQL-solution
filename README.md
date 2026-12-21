@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Database
 |  |
 | ------- |
+| [0197-rising-temperature](https://github.com/mohammedashraf16/leetcode-SQL-solution/tree/master/0197-rising-temperature) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/mohammedashraf16/leetcode-SQL-solution/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/mohammedashraf16/leetcode-SQL-solution/tree/master/0577-employee-bonus) |
 | [0620-not-boring-movies](https://github.com/mohammedashraf16/leetcode-SQL-solution/tree/master/0620-not-boring-movies) |
